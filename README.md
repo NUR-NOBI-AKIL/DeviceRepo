@@ -1,2 +1,2 @@
 # this is my Device Repo.
-# this is new feature.
+# this is new feature. this will be focused.
